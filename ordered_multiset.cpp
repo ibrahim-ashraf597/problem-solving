@@ -9,7 +9,8 @@ using namespace __gnu_pbds;
 
 template<class T>
 using ordered_multiset = tree<pair<T, T>, null_type, less<pair<T, T>>, rb_tree_tag, tree_order_statistics_node_update>;
-
+ //  if (s[x].size() > s[u].size())
+//s[u].swap(s[x]);
 int32_t main() {
     ios_base::sync_with_stdio(false);
     cin.tie(nullptr);
